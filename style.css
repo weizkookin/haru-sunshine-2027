@@ -3,3 +3,38 @@
 :root{--cream:#f3faff;--brown:#3269ad;--ink:#244664;--red:#b84d50;--line:#c4e1ef}body{font-family:system-ui,"Noto Sans TC",sans-serif;background:linear-gradient(140deg,#e5f9d8,#d7eef8 40%,#e7efff)}header{background:#ffffffa8;position:sticky;top:0;z-index:3;backdrop-filter:blur(12px)}main{max-width:1040px;padding:16px}section{background:#ffffffc9;border:1px solid white;border-radius:24px;margin-bottom:18px;box-shadow:0 8px 28px #4679a411}.hero{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:24px;background:linear-gradient(135deg,#e5f9d8,#b9dcf5);padding:28px}.hero h1{margin:16px 0}.hero h1 img{width:100%;max-width:430px;height:auto}.hero-poster{width:100%;border-radius:18px;display:block;box-shadow:0 8px 24px #4275a42b}.weather{display:inline-block;background:#f2ff85;border-radius:30px;padding:7px 14px;font-size:13px;font-weight:700}.hero h2{font-size:clamp(20px,3vw,30px)}small,.muted{color:#416987}button,.btn{background:#3269ad;border-radius:30px;box-shadow:3px 4px #92d9f0;font-weight:700}.products article{background:#fff;border-radius:16px;border-color:#d5eaf4}.art{background:linear-gradient(145deg,#e5f9d8,#d8ecff);border-radius:12px}.ticket,fieldset label,#nickname{background:#f3faff;border-radius:14px}fieldset label:has(input:checked){background:#e5f9d8;border-color:#609be7}footer{background:#3269ad}.count b{color:#3269ad;font-weight:700}.count>div{background:#e8f5ff;border-radius:12px;padding:8px 12px} @media(max-width:650px){main{padding:10px}.hero{grid-template-columns:1fr;padding:20px}.hero-poster{max-width:420px;margin:auto}.hero h1 img{max-width:280px}.count>div{padding:6px}.count b{font-size:28px}}
 /* V2.1 responsive sizing */
 html{width:100%;overflow-x:hidden}body{min-width:0}main{width:100%;max-width:1040px}section{min-width:0}.hero{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.hero-copy{min-width:0;width:100%}.hero h1{font-size:0;line-height:1;letter-spacing:0}.hero h1 img{display:block;width:100%;max-width:430px;height:auto;margin:auto}.hero-poster{min-width:0;max-width:100%;width:100%;height:auto;object-fit:contain}.count{gap:clamp(4px,2vw,20px)}.count>div{min-width:0}.products article{min-width:0}nav{flex-wrap:wrap} @media(max-width:650px){.hero{grid-template-columns:minmax(0,1fr);gap:20px}.hero h1 img{max-width:300px}.hero-poster{max-width:420px}.count b{font-size:clamp(20px,7vw,28px)}.count small{font-size:10px}}
+
+/* V2.2 — event identity and poster-inspired title */
+.event-brand{font-size:clamp(9px,1.4vw,12px);line-height:1.35;letter-spacing:.06em;max-width:65%}
+header nav{flex-shrink:0;gap:10px}
+.hero-slogan{position:relative;max-width:350px;margin:20px auto 22px;padding:16px 12px 12px;color:#244664}
+.hero-slogan h2{font-family:"LXGW WenKai TC","Kaiti TC","DFKai-SB","BiauKai",cursive,sans-serif;font-size:clamp(27px,4.2vw,43px);font-weight:700;line-height:1.28;letter-spacing:.06em;transform:rotate(-5deg);margin:0 0 12px;color:#fff;background:#6094bd;border:3px solid #f5fffa;border-radius:28% 14% 26% 11% / 14% 29% 17% 24%;padding:15px 7px 17px;text-shadow:0 1px 1px #396c97;box-shadow:4px 5px 0 #8bb9d670}
+.hero-slogan h2 span{display:block;white-space:nowrap}
+.hero-slogan h2 em{font-style:normal;color:#f2ff85}
+.hero-slogan p{font-size:clamp(13px,2vw,16px);font-weight:650;margin:20px 0 0;letter-spacing:.025em;color:#244664}
+@media(max-width:420px){header{gap:8px;padding:12px}.event-brand{max-width:55%;font-size:9px}header nav{gap:7px;font-size:10px}.hero-slogan{padding:10px 2px 5px;margin:14px auto 20px}.hero-slogan h2{font-size:clamp(25px,8vw,35px)}}
+
+
+/* V2.3 — support goods, prescription and pharmacist */
+[hidden]{display:none!important}
+.products .art{height:auto;aspect-ratio:1;overflow:hidden}
+.products .art img{display:block;width:100%;height:100%;object-fit:contain;transition:transform .25s ease}
+@media(hover:hover){.products .art:hover img{transform:scale(1.055)}}
+.products article{padding:12px}
+#rx{width:min(100%,420px);height:auto;max-width:none;box-shadow:0 8px 22px #3269ad20;border-radius:0}
+#rx-error{color:#a74636}
+#result button,#result .btn{margin:4px}
+.sponsor{margin-top:30px;background:#e8f5ff;border:1px solid #c4e1ef;border-radius:18px;padding:20px}
+.sponsor h3{font-size:20px;margin:0 0 10px;color:#3269ad}
+.sponsor ul{padding-left:1.3em}
+.sponsor-btn{max-width:100%;text-align:center}
+.photo-carousel{max-width:460px;margin:20px auto 0}
+.photo-stage{position:relative;aspect-ratio:4/5;background:#e5f4fa;border-radius:18px;overflow:hidden;display:grid;place-items:center;touch-action:pan-y}
+.photo-stage img{width:100%;height:100%;object-fit:contain;display:block}
+.photo-arrow{position:absolute;top:50%;transform:translateY(-50%);border-radius:50%;width:42px;height:42px;padding:0;display:grid;place-items:center;font-size:28px;line-height:1;box-shadow:none;background:#3269adcc}
+.photo-arrow.prev{left:10px}.photo-arrow.next{right:10px}
+.photo-dots{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin:15px auto 8px}
+.photo-dots button{padding:0;width:12px;height:12px;box-shadow:none;border-radius:50%;background:#b5d5e8}
+.photo-dots button[aria-current="true"]{background:#3269ad}
+.photo-pause{font-size:12px;padding:5px 12px;box-shadow:none;background:transparent;color:#3269ad;text-decoration:underline}
+@media(max-width:400px){.products article{padding:8px}.products article b{font-size:14px}}
