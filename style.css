@@ -38,3 +38,27 @@ header nav{flex-shrink:0;gap:10px}
 .photo-dots button[aria-current="true"]{background:#3269ad}
 .photo-pause{font-size:12px;padding:5px 12px;box-shadow:none;background:transparent;color:#3269ad;text-decoration:underline}
 @media(max-width:400px){.products article{padding:8px}.products article b{font-size:14px}}
+
+
+/* V2.4 — original slogan illustration and grouped order links */
+.hero-slogan{padding:0;margin:18px auto 20px;max-width:340px;width:100%}
+.slogan-art{position:relative;width:100%;aspect-ratio:596/414;overflow:hidden}
+.slogan-art img{position:absolute;display:block;max-width:none;width:274.832215%;height:auto;left:-9.228188%;top:-127.05314%;margin:0}
+.hero-slogan p{margin:10px 0 0}
+#order .sponsor{margin:10px 0 4px;padding:16px}
+#order .sponsor p{margin:8px 0}
+.order-actions{margin-top:22px}
+.order-buttons{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.order-buttons .order-link{display:flex;align-items:center;justify-content:center;text-align:center;line-height:1.5;min-width:0;padding:13px 16px}
+.order-buttons .sponsor-btn{background:#f2ff85;color:#244664;box-shadow:3px 4px #b9d9ea}
+@media(max-width:520px){.order-buttons{grid-template-columns:1fr}.hero-slogan{width:min(100%,300px)}}
+
+
+/* V2.5 — distinguish general and sponsored support */
+.fee-options{display:grid;grid-template-columns:1fr;gap:10px;margin:12px 0 6px}
+#order .fee-option{border:1px solid #c4e1ef;background:#f3faff;border-radius:14px;padding:16px;margin:0;min-width:0}
+#order .fee-option h3{font-size:17px;color:#3269ad;margin:0 0 8px}
+#order .fee-option p{margin:6px 0}
+#order .fee-option.sponsor{background:#e8f4ff}
+.order-buttons .order-link{background:#3269ad;color:#fff;box-shadow:3px 4px #a1c7ec}
+.order-buttons .sponsor-btn{background:#92c8f3;color:#22476e;box-shadow:3px 4px #c4dff5}
