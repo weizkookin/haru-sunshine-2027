@@ -30,10 +30,10 @@ header nav{flex-shrink:0;gap:10px}
 .sponsor ul{padding-left:1.3em}
 .sponsor-btn{max-width:100%;text-align:center}
 /* 手動滑動相簿 */
-.photo-gallery{max-width:530px;margin:20px auto 0}
-.photo-gallery-track{display:flex;gap:12px;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;overscroll-behavior-x:contain;border-radius:18px;scrollbar-width:thin;scrollbar-color:#a7cde6 transparent;padding-bottom:8px;cursor:grab}
+.photo-gallery{width:100%;max-width:460px;min-width:0;margin:20px auto 0}
+.photo-gallery-track{display:flex;align-items:flex-start;min-width:0;width:100%;gap:12px;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;overscroll-behavior-x:contain;border-radius:18px;scrollbar-width:thin;scrollbar-color:#a7cde6 transparent;padding-bottom:8px;cursor:grab}
 .photo-gallery-track:focus-visible{outline:2px solid #3269ad;outline-offset:4px}
-.photo-gallery-track img{flex:0 0 88%;width:88%;min-width:0;aspect-ratio:3/4;object-fit:contain;background:#e5f4fa;border-radius:16px;scroll-snap-align:start;display:block;user-select:none;-webkit-user-drag:none}
+.photo-gallery-track img{flex:0 0 88%;width:88%;max-width:88%;min-width:0;height:auto;aspect-ratio:3/4;object-fit:contain;background:#e5f4fa;border-radius:16px;scroll-snap-align:start;display:block;user-select:none;-webkit-user-drag:none}
 .photo-gallery-track img:last-child{scroll-snap-align:end}
 .photo-gallery-track.dragging{cursor:grabbing;scroll-snap-type:none}
 .photo-gallery-controls{display:flex;justify-content:center;align-items:center;gap:18px;margin-top:12px}
